@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratyush Kumar Dwivedi | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f5f6fa;
+      color: #2f3640;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #273c75;
+      color: #fff;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 5px;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fbc531;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #192a56;
+      border-bottom: 3px solid #fbc531;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about p {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill {
+      background: #dcdde1;
+      padding: 12px 22px;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: transform 0.3s;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+      background: #fbc531;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    .project h3 {
+      margin-bottom: 10px;
+      color: #273c75;
+    }
+
+    .contact-info {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .contact-info p {
+      margin: 10px 0;
+    }
+
+    .contact-info a {
+      color: #273c75;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .social-links {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      font-size: 1.1rem;
+      color: #fff;
+      background: #273c75;
+      padding: 10px 20px;
+      border-radius: 25px;
+      transition: background 0.3s;
+    }
+
+    .social-links a:hover {
+      background: #fbc531;
+      color: #192a56;
+    }
+
+    footer {
+      background: #273c75;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pratyush Kumar Dwivedi</h1>
+    <p>B.Tech CSE | HTML, CSS, JS | Artificial Intelligence Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I am <strong>Pratyush Kumar Dwivedi</strong>, currently pursuing 
+      <strong>B.Tech in Computer Science & Engineering</strong> at 
+      <em>Dev Bhoomi Uttarakhand University</em>.  
+      I am passionate about <b>programming, problem-solving, artificial intelligence, and web development</b>.  
+      I enjoy building creative projects that solve real-world problems and allow me to explore both core programming and modern technologies.
+      <br><br>
+      My aim is to grow as a versatile software engineer who contributes to innovative projects, collaborates effectively with teams, and applies critical thinking to deliver impactful results in the IT industry.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p style="text-align:center;">
+      🎓 <b>B.Tech in Computer Science & Engineering</b> <br>
+      Dev Bhoomi Uttarakhand University <br>
+      <i>2022 – Present</i>
+    </p>
+    <p style="text-align:center; margin-top:15px;">
+      Coursework includes: Data Structures, Algorithms, Artificial Intelligence, Database Management Systems, 
+      Operating Systems, and Software Engineering.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">C Programming</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Core Java</div>
+      <div class="skill">Artificial Intelligence</div>
+      <div class="skill">Problem Solving</div>
+    </div>
+    <p style="text-align:center; margin-top:20px; font-size:1rem; max-width:800px; margin:auto;">
+      Along with technical skills, I also focus on communication, teamwork, and leadership qualities 
+      that help me adapt and contribute effectively in professional environments.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>AI Weather App</h3>
+        <p>
+          A smart web-based weather forecasting application that integrates an external weather API with JavaScript.  
+          It provides real-time updates, location-based forecasts, and a clean UI to improve user experience.  
+          Technologies: <b>HTML, CSS, JavaScript, API</b>.
+        </p>
+      </div>
+      <div class="project">
+        <h3>MovieX Web Page</h3>
+        <p>
+          A dynamic and interactive movie information website where users can browse popular films, check ratings, 
+          and explore categories. Designed with modern UI principles for a seamless experience.  
+          Technologies: <b>HTML, CSS, JavaScript</b>.
+        </p>
+      </div>
+      <div class="project">
+        <h3>Bus Reservation System</h3>
+        <p>
+          A console-based C programming project designed to manage bus reservations.  
+          It allows passengers to book tickets, view records, and manage availability efficiently.  
+          Technologies: <b>C Programming</b>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:pratyushkumar.22btcse0171@dbuumail.in">pratyushkumar.22btcse0171@dbuumail.in</a></p>
+      <p>Phone: <a href="tel:+919044382093">+91 9044382093</a></p>
+    </div>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/pratyush-kumar-dwivedi-b88610237?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+      <a href="https://github.com/pratyushKumar45" target="_blank">GitHub</a>
+      <a href="resume.pdf" download>Download Resume</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Pratyush Kumar Dwivedi | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
